@@ -1,0 +1,8 @@
+[
+  {"id": "flip_phone", "worldId": "y2k_mall", "displayName": "Flip Phone", "iconRole": "flip_phone", "colorTag": "pink", "silhouette": "tall_rectangle", "createsSpecialBias": "glitter_star"},
+  {"id": "purple_heart", "worldId": "y2k_mall", "displayName": "Purple Heart Gem", "iconRole": "heart_gem", "colorTag": "purple", "silhouette": "rounded_heart"},
+  {"id": "blue_star", "worldId": "y2k_mall", "displayName": "Blue Star", "iconRole": "blue_star", "colorTag": "aqua", "silhouette": "angular_star", "createsSpecialBias": "glitter_star"},
+  {"id": "shopping_bag", "worldId": "y2k_mall", "displayName": "Shopping Bag", "iconRole": "shopping_bag", "colorTag": "orange", "silhouette": "blocky_bag"},
+  {"id": "mirror_ball", "worldId": "y2k_mall", "displayName": "Mirror Ball", "iconRole": "mirror_ball", "colorTag": "chrome", "silhouette": "circle", "createsSpecialBias": "mirror_ball_pop"},
+  {"id": "cd", "worldId": "y2k_mall", "displayName": "CD", "iconRole": "cd", "colorTag": "silver", "silhouette": "disc", "createsSpecialBias": "cd_burst"}
+]

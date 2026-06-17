@@ -1,0 +1,4 @@
+[
+  {"id": "display_glass", "displayName": "Display Glass", "behavior": "blockerHitPoints", "blocksTileSwap": false, "objectiveEvent": "blockerCleared"},
+  {"id": "checkout_zone", "displayName": "Checkout Zone", "behavior": "dropCaptureZone", "blocksTileSwap": false, "objectiveEvent": "dropCaptured"}
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "post_y2k_floor_1_aesthetic_choice",
+    "offeredWorldIds": ["plant_greenhouse", "dreamy_bedroom", "kawaii_kitchen"],
+    "pickCount": 1,
+    "difficultyScaleByUnlockOrder": true
+  }
+]

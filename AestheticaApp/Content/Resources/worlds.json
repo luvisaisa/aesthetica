@@ -1,0 +1,13 @@
+[
+  {
+    "id": "y2k_mall",
+    "name": "Y2K Mall",
+    "firstPlayable": true,
+    "chapterIds": ["y2k_mall_floor_1"],
+    "tileIds": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"],
+    "specialIds": ["glitter_star", "mirror_ball_pop", "cd_burst"],
+    "boardElementIds": ["display_glass", "checkout_zone"],
+    "roomId": "y2k_lounge",
+    "currencyIds": ["style_stars", "y2k_tokens", "fragments"]
+  }
+]

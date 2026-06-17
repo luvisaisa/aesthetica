@@ -1,0 +1,5 @@
+[
+  {"id": "glitter_star", "displayName": "Glitter Star", "creation": "match4", "effect": "clearLine", "params": {"lineLength": 7}},
+  {"id": "mirror_ball_pop", "displayName": "Mirror Ball Pop", "creation": "matchLT", "effect": "clearRadius", "params": {"radius": 1}},
+  {"id": "cd_burst", "displayName": "CD Burst", "creation": "match5", "effect": "clearTileType", "params": {"target": "selectedTileId"}}
+]
