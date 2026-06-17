@@ -1,0 +1,16 @@
+[
+  {
+    "id": "y2k_lounge",
+    "worldId": "y2k_mall",
+    "displayName": "Y2K Lounge",
+    "activeSlotCount": 2,
+    "zones": [
+      {"id": "sofa_zone", "displayName": "Sofa Zone", "zoneType": "sofa", "acceptedCategories": ["seating"], "acceptedSizes": ["tiny", "small", "medium", "large"], "subslotCount": 3, "anchorOnly": true},
+      {"id": "tv_wall", "displayName": "TV Wall", "zoneType": "tv_wall", "acceptedCategories": ["tech", "wall", "diva"], "acceptedSizes": ["small", "medium", "large", "diva"], "subslotCount": 3, "anchorOnly": true},
+      {"id": "coffee_table", "displayName": "Coffee Table", "zoneType": "coffee_table", "acceptedCategories": ["surface", "collectible", "tech"], "acceptedSizes": ["tiny", "small", "medium"], "subslotCount": 3},
+      {"id": "floor_center", "displayName": "Floor Center", "zoneType": "floor_center", "acceptedCategories": ["floor", "surface", "statement"], "acceptedSizes": ["medium", "large", "statement"], "subslotCount": 2},
+      {"id": "left_lighting", "displayName": "Left Lighting", "zoneType": "left_lighting", "acceptedCategories": ["lighting", "wall"], "acceptedSizes": ["small", "medium", "large"], "subslotCount": 2},
+      {"id": "right_display", "displayName": "Right Display", "zoneType": "right_display", "acceptedCategories": ["plant", "collectible", "surface"], "acceptedSizes": ["tiny", "small", "medium"], "subslotCount": 3}
+    ]
+  }
+]

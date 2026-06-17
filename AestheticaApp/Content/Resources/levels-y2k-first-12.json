@@ -1,0 +1,98 @@
+[
+  {
+    "id": "level_001", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 1,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "cd"], "seedKey": "y2k_floor_1_level_001"},
+    "moves": 18,
+    "objectives": [{"type": "collectTiles", "tileId": "flip_phone", "count": 18}],
+    "rewards": {"firstClear": [{"type": "styleStars", "amount": 80}, {"type": "unlock", "unlock": {"type": "level", "id": "level_002"}}], "replay": [{"type": "styleStars", "amount": 20}], "ratingStars": [{"stars": 1, "minScore": 1000}, {"stars": 2, "minScore": 1800}, {"stars": 3, "minScore": 2600}]},
+    "tutorialBeat": "swap_match_moves_style_stars"
+  },
+  {
+    "id": "level_002", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 2,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "cd"], "seedKey": "y2k_floor_1_level_002", "fixedTiles": [{"tileId": "blue_star", "cell": {"row": 2, "col": 1}}, {"tileId": "blue_star", "cell": {"row": 2, "col": 2}}, {"tileId": "blue_star", "cell": {"row": 2, "col": 3}}]},
+    "moves": 20,
+    "objectives": [{"type": "collectTiles", "tileId": "blue_star", "count": 16}],
+    "rewards": {"firstClear": [{"type": "styleStars", "amount": 90}, {"type": "unlock", "unlock": {"type": "level", "id": "level_003"}}], "replay": [{"type": "styleStars", "amount": 22}], "ratingStars": [{"stars": 1, "minScore": 1200}, {"stars": 2, "minScore": 2100}, {"stars": 3, "minScore": 3000}]},
+    "tutorialBeat": "create_use_glitter_star"
+  },
+  {
+    "id": "level_003", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 3,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_003", "blockers": [{"elementId": "display_glass", "cells": [{"row": 2, "col": 2}, {"row": 2, "col": 3}, {"row": 2, "col": 4}, {"row": 3, "col": 2}, {"row": 3, "col": 4}, {"row": 4, "col": 2}, {"row": 4, "col": 3}, {"row": 4, "col": 4}], "hitPoints": 1}]},
+    "moves": 22,
+    "objectives": [{"type": "clearBlockers", "elementId": "display_glass", "count": 8}],
+    "rewards": {"firstClear": [{"type": "itemFragments", "itemId": "bubble_lamp", "amount": 2}, {"type": "unlock", "unlock": {"type": "level", "id": "level_004"}}], "replay": [{"type": "styleStars", "amount": 24}], "ratingStars": [{"stars": 1, "minScore": 1500}, {"stars": 2, "minScore": 2400}, {"stars": 3, "minScore": 3300}]},
+    "tutorialBeat": "display_glass_adjacent_clear"
+  },
+  {
+    "id": "level_004", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 4,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_004", "blockers": [{"elementId": "display_glass", "cells": [{"row": 1, "col": 2}, {"row": 1, "col": 3}, {"row": 1, "col": 4}, {"row": 3, "col": 1}, {"row": 3, "col": 5}, {"row": 5, "col": 2}, {"row": 5, "col": 3}, {"row": 5, "col": 4}, {"row": 2, "col": 3}, {"row": 4, "col": 3}], "hitPoints": 1}]},
+    "moves": 22,
+    "objectives": [{"type": "collectTiles", "tileId": "purple_heart", "count": 20}, {"type": "clearBlockers", "elementId": "display_glass", "count": 10}],
+    "rewards": {"firstClear": [{"type": "itemFragments", "itemId": "bubble_lamp", "amount": 1}, {"type": "itemFragments", "itemId": "lip_gloss_tray", "amount": 1}, {"type": "unlock", "unlock": {"type": "level", "id": "level_005"}}], "replay": [{"type": "styleStars", "amount": 25}], "ratingStars": [{"stars": 1, "minScore": 1700}, {"stars": 2, "minScore": 2600}, {"stars": 3, "minScore": 3600}]},
+    "tutorialBeat": "two_objective_tray"
+  },
+  {
+    "id": "level_005", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 5,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_005", "dropObjects": [{"objectId": "drop_bubble_lamp_001", "itemId": "bubble_lamp", "startCell": {"row": 1, "col": 3}, "captureZoneId": "checkout_zone", "rewardOnWin": {"type": "decorItem", "itemId": "bubble_lamp"}}]},
+    "moves": 24,
+    "objectives": [{"type": "captureDropObject", "itemId": "bubble_lamp", "count": 1}],
+    "rewards": {"firstClear": [{"type": "decorItem", "itemId": "bubble_lamp"}, {"type": "unlock", "unlock": {"type": "room", "id": "y2k_lounge"}}, {"type": "unlock", "unlock": {"type": "level", "id": "level_006"}}], "replay": [{"type": "styleStars", "amount": 26}, {"type": "itemFragments", "itemId": "bubble_lamp", "amount": 1}], "ratingStars": [{"stars": 1, "minScore": 1900}, {"stars": 2, "minScore": 2900}, {"stars": 3, "minScore": 3900}]},
+    "tutorialBeat": "first_decor_capture"
+  },
+  {
+    "id": "level_006", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 6,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_006", "blockers": [{"elementId": "display_glass", "cells": [{"row": 3, "col": 0}, {"row": 3, "col": 1}, {"row": 3, "col": 2}, {"row": 3, "col": 3}, {"row": 3, "col": 4}, {"row": 3, "col": 5}, {"row": 3, "col": 6}, {"row": 4, "col": 1}, {"row": 4, "col": 2}, {"row": 4, "col": 4}, {"row": 4, "col": 5}, {"row": 5, "col": 3}], "hitPoints": 1}]},
+    "moves": 24,
+    "objectives": [{"type": "collectTiles", "tileId": "blue_star", "count": 18}, {"type": "clearBlockers", "elementId": "display_glass", "count": 12}],
+    "rewards": {"firstClear": [{"type": "itemFragments", "itemId": "glass_coffee_table", "amount": 1}, {"type": "itemFragments", "itemId": "flip_phone_display", "amount": 1}, {"type": "unlock", "unlock": {"type": "level", "id": "level_007"}}], "replay": [{"type": "styleStars", "amount": 28}], "ratingStars": [{"stars": 1, "minScore": 2100}, {"stars": 2, "minScore": 3200}, {"stars": 3, "minScore": 4300}]},
+    "tutorialBeat": "active_bubble_lamp_preview"
+  },
+  {
+    "id": "level_007", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 7,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_007", "dropObjects": [{"objectId": "drop_designer_bags_001", "itemId": "designer_bags", "startCell": {"row": 1, "col": 3}, "captureZoneId": "checkout_zone", "rewardOnWin": {"type": "itemFragments", "itemId": "designer_bags", "amount": 1}}]},
+    "moves": 25,
+    "objectives": [{"type": "captureDropObject", "itemId": "designer_bags", "count": 1}],
+    "rewards": {"firstClear": [{"type": "itemFragments", "itemId": "designer_bags", "amount": 2}, {"type": "unlock", "unlock": {"type": "activeSlot", "id": "slot_2"}}, {"type": "unlock", "unlock": {"type": "level", "id": "level_008"}}], "replay": [{"type": "styleStars", "amount": 30}, {"type": "itemFragments", "itemId": "designer_bags", "amount": 1}], "ratingStars": [{"stars": 1, "minScore": 2300}, {"stars": 2, "minScore": 3500}, {"stars": 3, "minScore": 4700}]},
+    "tutorialBeat": "checkout_lane"
+  },
+  {
+    "id": "level_008", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 8,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_008", "dropObjects": [{"objectId": "drop_cd_stack_001", "itemId": "cd_stack", "startCell": {"row": 2, "col": 4}, "captureZoneId": "checkout_zone", "rewardOnWin": {"type": "itemFragments", "itemId": "cd_stack", "amount": 1}}], "fixedTiles": [{"tileId": "cd", "cell": {"row": 2, "col": 1}}, {"tileId": "cd", "cell": {"row": 2, "col": 2}}, {"tileId": "cd", "cell": {"row": 2, "col": 3}}, {"tileId": "cd", "cell": {"row": 2, "col": 4}}]},
+    "moves": 25,
+    "objectives": [{"type": "collectTiles", "tileId": "cd", "count": 22}, {"type": "captureDropObject", "itemId": "cd_stack", "count": 1}],
+    "rewards": {"firstClear": [{"type": "itemFragments", "itemId": "cd_stack", "amount": 2}, {"type": "unlock", "unlock": {"type": "level", "id": "level_009"}}], "replay": [{"type": "styleStars", "amount": 32}, {"type": "itemFragments", "itemId": "cd_stack", "amount": 1}], "ratingStars": [{"stars": 1, "minScore": 2500}, {"stars": 2, "minScore": 3800}, {"stars": 3, "minScore": 5100}]},
+    "tutorialBeat": "cd_burst"
+  },
+  {
+    "id": "level_009", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 9,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_009", "blockers": [{"elementId": "display_glass", "cells": [{"row": 1, "col": 1}, {"row": 1, "col": 2}, {"row": 1, "col": 4}, {"row": 1, "col": 5}, {"row": 2, "col": 1}, {"row": 2, "col": 5}, {"row": 3, "col": 1}, {"row": 3, "col": 5}, {"row": 4, "col": 1}, {"row": 4, "col": 5}, {"row": 5, "col": 1}, {"row": 5, "col": 2}, {"row": 5, "col": 4}, {"row": 5, "col": 5}], "hitPoints": 1}], "dropObjects": [{"objectId": "drop_glass_coffee_table_001", "itemId": "glass_coffee_table", "startCell": {"row": 1, "col": 3}, "captureZoneId": "checkout_zone", "rewardOnWin": {"type": "itemFragments", "itemId": "glass_coffee_table", "amount": 1}}]},
+    "moves": 26,
+    "objectives": [{"type": "clearBlockers", "elementId": "display_glass", "count": 14}, {"type": "captureDropObject", "itemId": "glass_coffee_table", "count": 1}],
+    "rewards": {"firstClear": [{"type": "itemFragments", "itemId": "glass_coffee_table", "amount": 2}, {"type": "unlock", "unlock": {"type": "level", "id": "level_010"}}], "replay": [{"type": "styleStars", "amount": 34}, {"type": "itemFragments", "itemId": "glass_coffee_table", "amount": 1}], "ratingStars": [{"stars": 1, "minScore": 2700}, {"stars": 2, "minScore": 4100}, {"stars": 3, "minScore": 5500}]},
+    "tutorialBeat": "capture_and_blockers"
+  },
+  {
+    "id": "level_010", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 10,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_010", "dropObjects": [{"objectId": "drop_heart_pillow_001", "itemId": "heart_pillow", "startCell": {"row": 2, "col": 3}, "captureZoneId": "checkout_zone", "rewardOnWin": {"type": "decorItem", "itemId": "heart_pillow"}}]},
+    "moves": 26,
+    "objectives": [{"type": "collectTiles", "tileId": "shopping_bag", "count": 24}, {"type": "captureDropObject", "itemId": "heart_pillow", "count": 1}],
+    "rewards": {"firstClear": [{"type": "decorItem", "itemId": "heart_pillow"}, {"type": "unlock", "unlock": {"type": "setPanel", "id": "bubblegum_lounge"}}, {"type": "unlock", "unlock": {"type": "level", "id": "level_011"}}], "replay": [{"type": "styleStars", "amount": 36}, {"type": "itemFragments", "itemId": "heart_pillow", "amount": 1}], "ratingStars": [{"stars": 1, "minScore": 2900}, {"stars": 2, "minScore": 4400}, {"stars": 3, "minScore": 5900}]},
+    "tutorialBeat": "second_room_power"
+  },
+  {
+    "id": "level_011", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 11,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_011", "blockers": [{"elementId": "display_glass", "cells": [{"row": 0, "col": 1}, {"row": 0, "col": 5}, {"row": 1, "col": 0}, {"row": 1, "col": 2}, {"row": 1, "col": 4}, {"row": 1, "col": 6}, {"row": 2, "col": 1}, {"row": 2, "col": 5}, {"row": 4, "col": 1}, {"row": 4, "col": 5}, {"row": 5, "col": 0}, {"row": 5, "col": 2}, {"row": 5, "col": 4}, {"row": 5, "col": 6}, {"row": 6, "col": 1}, {"row": 6, "col": 5}], "hitPoints": 1}]},
+    "moves": 27,
+    "objectives": [{"type": "clearBlockers", "elementId": "display_glass", "count": 16}, {"type": "collectTiles", "tileId": "mirror_ball", "count": 20}],
+    "rewards": {"firstClear": [{"type": "itemFragments", "itemId": "purple_sofa", "amount": 1}, {"type": "itemFragments", "itemId": "chrome_floor_lamp", "amount": 1}, {"type": "unlock", "unlock": {"type": "level", "id": "level_012"}}], "replay": [{"type": "styleStars", "amount": 38}], "ratingStars": [{"stars": 1, "minScore": 3100}, {"stars": 2, "minScore": 4700}, {"stars": 3, "minScore": 6300}]},
+    "tutorialBeat": "mirror_ball_pop"
+  },
+  {
+    "id": "level_012", "worldId": "y2k_mall", "chapterId": "y2k_mall_floor_1", "index": 12,
+    "board": {"width": 7, "height": 7, "tilePool": ["flip_phone", "purple_heart", "blue_star", "shopping_bag", "mirror_ball", "cd"], "seedKey": "y2k_floor_1_level_012", "dropObjects": [{"objectId": "drop_glitter_rug_001", "itemId": "glitter_rug", "startCell": {"row": 1, "col": 2}, "captureZoneId": "checkout_zone", "rewardOnWin": {"type": "itemFragments", "itemId": "glitter_rug", "amount": 1}}, {"objectId": "drop_heart_neon_001", "itemId": "heart_neon_sign", "startCell": {"row": 1, "col": 4}, "captureZoneId": "checkout_zone", "rewardOnWin": {"type": "itemFragments", "itemId": "heart_neon_sign", "amount": 1}}]},
+    "moves": 28,
+    "objectives": [{"type": "captureDropObject", "itemId": "glitter_rug", "count": 1}, {"type": "captureDropObject", "itemId": "heart_neon_sign", "count": 1}, {"type": "collectTiles", "tileId": "blue_star", "count": 28}],
+    "rewards": {"firstClear": [{"type": "itemFragments", "itemId": "glitter_rug", "amount": 2}, {"type": "itemFragments", "itemId": "plasma_tv", "amount": 1}, {"type": "unlock", "unlock": {"type": "collection", "id": "y2k_collection"}}, {"type": "unlock", "unlock": {"type": "chapterComplete", "id": "y2k_mall_floor_1"}}, {"type": "unlock", "unlock": {"type": "aestheticChoice", "id": "post_y2k_floor_1_aesthetic_choice"}}], "replay": [{"type": "styleStars", "amount": 40}, {"type": "itemFragments", "itemId": "glitter_rug", "amount": 1}], "ratingStars": [{"stars": 1, "minScore": 3400}, {"stars": 2, "minScore": 5100}, {"stars": 3, "minScore": 6800}]},
+    "tutorialBeat": "replay_and_collection"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "bubblegum_lounge",
+    "displayName": "Bubblegum Lounge",
+    "itemIds": ["bubble_lamp", "heart_pillow", "glitter_rug", "purple_sofa", "heart_neon_sign", "glass_coffee_table"],
+    "thresholds": {
+      "two": {"placedCount": 2, "effectId": "bubblegum_two_badge", "styleScoreBonus": 25, "roomVisual": "soft_pink_room_glow"},
+      "four": {"placedCount": 4, "effectId": "bubblegum_four_cascade", "styleScoreBonus": 75, "roomVisual": "brighter_neon_accents"},
+      "six": {"placedCount": 6, "effectId": "bubblegum_six_glitter", "styleScoreBonus": 150, "roomVisual": "full_bubblegum_lounge_badge"}
+    }
+  }
+]

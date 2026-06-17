@@ -1,0 +1,64 @@
+name: Aesthetica
+options:
+  bundleIdPrefix: com.aesthetica
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "0.0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+targets:
+  AestheticaApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: AestheticaApp
+        excludes:
+          - "Content/Resources/**"
+    resources:
+      - path: AestheticaApp/Content/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aesthetica.app
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone:
+          - UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+        TARGETED_DEVICE_FAMILY: "1,2"
+    scheme:
+      testTargets:
+        - AestheticaTests
+  AestheticaTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: AestheticaTests
+    resources:
+      - path: AestheticaApp/Content/Resources
+    dependencies:
+      - target: AestheticaApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aesthetica.tests
+schemes:
+  Aesthetica:
+    build:
+      targets:
+        AestheticaApp: all
+        AestheticaTests: [test]
+    run:
+      config: Debug
+      executable: AestheticaApp
+    test:
+      config: Debug
+      targets:
+        - AestheticaTests
