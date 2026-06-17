@@ -1,0 +1,142 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/block-dangerous.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/block-uncleared-retirements.ps1"
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/block-secrets.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/block-instruction-drift.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/block-owner-drift.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/flag-requires-inspection.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/block-branch-policy-drift.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/enforce-plan-location.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/instruction-link-check.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/hook-policy-parity-check.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/active-lane-guard.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/integrator-gate-reminder.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/docs-authority-boundary-check.ps1"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/format-python.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/post-edit-lint.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/run-toc-sync.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/run-devlog-preview.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/sync-main-todo.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/sync-main-devlog.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/sync-main-changelog.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/sync-main-current-state.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/sync-main-roadmap.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/sync-main-architecture.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/sync-main-command-toc.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/sync-main-onboarding.ps1"
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/log-session.ps1"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/pwsh-shim.ps1 .github/hooks/session-setup.ps1"
+          }
+        ]
+      }
+    ]
+  }
+}
